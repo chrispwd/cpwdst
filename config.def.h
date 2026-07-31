@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "monospace:size=14";
+static char *font = "monospace:size=13";
 /* Spare fonts */
 static char *font2[] = {
 	"Symbols Nerd Font:pixelsize=12:antialias=true:autohint=true",
@@ -100,34 +100,34 @@ char *termname = "st-256color";
  *
  *	stty tabs
  */
-unsigned int tabspaces = 4;
+unsigned int tabspaces = 2;
 
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
 
   /* 8 normal colors */
-  [0] = "#2b2b2b", /* black   */
-  [1] = "#cc9393", /* red     */
-  [2] = "#7f9f7f", /* green   */
-  [3] = "#f0dfaf", /* yellow  */
-  [4] = "#8cd0d3", /* blue    */
-  [5] = "#dc8cc3", /* magenta */
-  [6] = "#93e0e3", /* cyan    */
-  [7] = "#c0c0b2", /* white   */
+  [0] = "#093946", /* black   */
+  [1] = "#d7474e", /* red     */
+  [2] = "#798b04", /* green   */
+  [3] = "#a07b0d", /* yellow  */
+  [4] = "#1d87ce", /* blue    */
+  [5] = "#c74d90", /* magenta */
+  [6] = "#13948b", /* cyan    */
+  [7] = "#d4cfc1", /* white   */
 
   /* 8 bright colors */
-  [8]  = "#303030", /* black   */
-  [9]  = "#dfaf8f", /* red     */
-  [10] = "#4f4f4f", /* green   */
-  [11] = "#989890", /* yellow  */
-  [12] = "#bebeb0", /* blue    */
-  [13] = "#c0c0b2", /* magenta */
-  [14] = "#000000", /* cyan    */
-  [15] = "#dcdccc", /* white   */
+  [8]  = "#002b36", /* black   */
+  [9]  = "#c16424", /* red     */
+  [10] = "#536970", /* green   */
+  [11] = "#657377", /* yellow  */
+  [12] = "#748587", /* blue    */
+  [13] = "#7477c7", /* magenta */
+  [14] = "#93a1a1", /* cyan    */
+  [15] = "#e4e0d8", /* white   */
 
   /* special colors */
-  [256] = "#3f3f3f", /* background */
-  [257] = "#bebeb0", /* foreground */
+  [256] = "#002b36", /* background */
+  [257] = "#748587", /* foreground */
 };
 
 /*
