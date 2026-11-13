@@ -106,28 +106,28 @@ unsigned int tabspaces = 2;
 static const char *colorname[] = {
 
   /* 8 normal colors */
-  [0] = "#27292c", /* black   */
-  [1] = "#e53328", /* red     */
-  [2] = "#00a544", /* green   */
-  [3] = "#a89700", /* yellow  */
-  [4] = "#0389e5", /* blue    */
-  [5] = "#8f66e6", /* magenta */
-  [6] = "#009cb4", /* cyan    */
-  [7] = "#9e9e9e", /* white   */
+  [0] = "#24272b", /* black   */
+  [1] = "#ca736c", /* red     */
+  [2] = "#47a477", /* green   */
+  [3] = "#a38f2d", /* yellow  */
+  [4] = "#5794d0", /* blue    */
+  [5] = "#9481cc", /* magenta */
+  [6] = "#00a2af", /* cyan    */
+  [7] = "#bebebe", /* white   */
 
   /* 8 bright colors */
-  [8]  = "#323639", /* black   */
-  [9]  = "#dc7900", /* red     */
-  [10] = "#44464d", /* green   */
-  [11] = "#676c71", /* yellow  */
-  [12] = "#80868b", /* blue    */
-  [13] = "#9e9e9e", /* magenta */
-  [14] = "#997a6e", /* cyan    */
-  [15] = "#bebebe", /* white   */
+  [8]  = "#3e4044", /* black   */
+  [9]  = "#ba823a", /* red     */
+  [10] = "#636363", /* green   */
+  [11] = "#7a7a7a", /* yellow  */
+  [12] = "#8f8f8f", /* blue    */
+  [13] = "#bd72a8", /* magenta */
+  [14] = "#bebebe", /* cyan    */
+  [15] = "#fff7ed", /* white   */
 
   /* special colors */
-  [256] = "#202124", /* background */
-  [257] = "#80868b", /* foreground */
+  [256] = "#303338", /* background */
+  [257] = "#8f8f8f", /* foreground */
 };
 
 /*
