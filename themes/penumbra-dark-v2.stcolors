@@ -1,0 +1,43 @@
+/* Terminal colors (16 first used in escape sequence) */
+static const char *colorname[] = {
+
+  /* 8 normal colors */
+  [0] = "#202225", /* black   */
+  [1] = "#ba616b", /* red     */
+  [2] = "#519158", /* green   */
+  [3] = "#95891e", /* yellow  */
+  [4] = "#0081b3", /* blue    */
+  [5] = "#7076ae", /* magenta */
+  [6] = "#078986", /* cyan    */
+  [7] = "#dfd9d0", /* white   */
+
+  /* 8 bright colors */
+  [8]  = "#383a3d", /* black   */
+  [9]  = "#b3753f", /* red     */
+  [10] = "#5e6063", /* green   */
+  [11] = "#8b8b8b", /* yellow  */
+  [12] = "#8b8b8b", /* blue    */
+  [13] = "#b4b1ad", /* magenta */
+  [14] = "#9b68a1", /* cyan    */
+  [15] = "#efe8dd", /* white   */
+
+  /* special colors */
+  [256] = "#2c2e31", /* background */
+  [257] = "#8b8b8b", /* foreground */
+};
+
+/*
+ * Default colors (colorname index)
+ * foreground, background, cursor
+ */
+static unsigned int defaultfg = 257;
+static unsigned int defaultbg = 256;
+static unsigned int defaultcs = 257;
+
+/*
+ * Colors used, when the specific fg == defaultfg. So in reverse mode this
+ * will reverse too. Another logic would only make the simple feature too
+ * complex.
+ */
+static unsigned int defaultitalic = 7;
+static unsigned int defaultunderline = 7;
